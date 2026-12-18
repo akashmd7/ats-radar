@@ -5,32 +5,65 @@ Each company files engineering roles under its own job family. If a title below 
 - **Adobe** - [Senior Manager - Data Architecture & Engineering](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Mgr--Professional-Services-Consulting-4_R173708)  
   Bangalore
 
-- **Amazon** - [Senior Financial Analyst, Data Center Finance](https://www.amazon.jobs/en/jobs/10630953/senior-financial-analyst-data-center-finance)  
-  Hyderabad, Telangana, IND
+- **Adobe** - [Principal Scientist - Adobe Brand Intelligence](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Principal-Scientist---Adobe-Brand-Intelligence_R170230-1)  
+  Bangalore
 
-- **Amazon** - [Controls System Engineer, APAC Controls Deployment and Service Team](https://www.amazon.jobs/en/jobs/10631664/controls-system-engineer-apac-controls-deployment-and-service-team)  
-  Hyderabad, Telangana, IND
+- **Adobe** - [Full Stack Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197)  
+  Bangalore
+
+- **Adobe** - [Supplier Onboarding Specialist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Purchasing-Analyst-3_R173909)  
+  Bangalore
+
+- **Adobe** - [ACC/AJO Technical Architect](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Technical-Architect_R173707-1)  
+  Bangalore
+
+- **Adobe** - [ERC Generalist 2](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/ERC-Generalist-2_R172276)  
+  Bangalore
+
+- **Adobe** - [Senior Manager, Risk Advisory & Assurance Services (JAPAC)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Senior-Manager--Risk-Advisory---Assurance-Services--JAPAC-_R170952)  
+  Bangalore
+
+- **Adobe** - [Lead Forward Deployed Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Lead-Forward-Deployed-Engineer_R174234)  
+  Bangalore
+
+- **Adobe** - [Senior Technical Consultant- Workfront](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Senior-Technical-Consultant--Workfront_R167315)  
+  Bangalore
+
+- **Adobe** - [Value Analyst](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Value-Analyst_R174248)  
+  Bangalore
+
+- **Adobe** - [Security Test Architect](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173713)  
+  Bangalore
+
+- **Adobe** - [Program Manager](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Program-Manager_R174219)  
+  Bangalore
+
+- **Adobe** - [AEM Technical Architect](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Professional-Services-Consultant-4_R173710)  
+  Bangalore
+
+- **Adobe** - [2027 Intern - Research PhD Intern](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/XMLNAME-2027-Intern---Research-PhD-Intern_R173016)  
+  Bangalore
+
+- **Amazon** - [Data Scientist II, Risk and Compliance Solutions (RCS)](https://www.amazon.jobs/en/jobs/10632946/data-scientist-ii-risk-and-compliance-solutions-rcs)  
+  Bengaluru, Karnataka, IND
 
 - **Amazon** - [Software Development Engineer III, FireTV](https://www.amazon.jobs/en/jobs/10630588/software-development-engineer-iii-firetv)  
   Bengaluru, Karnataka, IND
 
-- **Amazon** - [Software Development Engineer II, Timehub Pay Extract](https://www.amazon.jobs/en/jobs/10629799/software-development-engineer-ii-timehub-pay-extract)  
-  Hyderabad, Telangana, IND
+- **Amgen** - [Data Scientist](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Data-Scientist_R-251196)  
+  India - Hyderabad
 
-- **Amazon** - [NW Deployment Build Lead, GND India Team](https://www.amazon.jobs/en/jobs/10629218/nw-deployment-build-lead-gnd-india-team)  
-  Hyderabad, Telangana, IND
+- **Amgen** - [Sr. Data Engineer – Clinical Data Hub](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Data-Engineer---Clinical-Data-Hub_R-244806)  
+  India - Hyderabad
 
-- **Barclays** - [PC Prime Equities Analyst](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/PC-Prime-Equities-Analyst_JR-0000137590)  
-  Chennai, DLF IT Park
+- **Amgen** - [Sr. Data Scientist – Data Sciences & AI](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Data-Scientist---Data-Sciences---AI_R-248500)  
+  India - Hyderabad
 
-- **Bristol Myers Squibb** - [Data Scientist II](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Hyderabad---TS---IN/Data-Scientist-II_R1607910)  
-  Hyderabad - TS - IN
+- **Caterpillar** - [Connectivity System Integration Senior Engineer](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chennai-Tamil-Nadu/Connectivity-System-Integration-Senior-Engineer_R0000376655)  
+  Chennai, Tamil Nadu
 
-- **Bristol Myers Squibb** - [Manager I, Data Engineering, Advanced Capabilities COE](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Hyderabad---TS---IN/Manager-I--Data-Engineering--Advanced-Capabilities-COE_R1606029)  
-  Hyderabad - TS - IN
-
-- **Bristol Myers Squibb** - [Senior Manager, II Data Governance](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/job/Hyderabad---TS---IN/Senior-Manager--II-Data-Governance_R1608821-1)  
-  Hyderabad - TS - IN
+- **Caterpillar** - [Engineer](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/Engineer_R0000407886)  
+  Bangalore, Karnataka
 
 - **Commonwealth Bank of Australia** - [Senior Product Owner](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Senior-Product-Owner_REQ270662)  
   Bangalore - Manyata Tech Park Road
@@ -39,9 +72,6 @@ Each company files engineering roles under its own job family. If a title below 
   Bangalore - Manyata Tech Park Road
 
 - **Commonwealth Bank of Australia** - [Senior Workplace Experience/Client Service/F&B Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Senior-F-B-Manager_REQ269782-1)  
-  Bangalore - Manyata Tech Park Road
-
-- **Commonwealth Bank of Australia** - [Data Scientist Senior Associate](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Data-Scientist-Senior-Associate_REQ267680)  
   Bangalore - Manyata Tech Park Road
 
 - **Commonwealth Bank of Australia** - [Security Senior Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Security-Senior-Manager_REQ270211-2)  
@@ -59,16 +89,25 @@ Each company files engineering roles under its own job family. If a title below 
 - **Commonwealth Bank of Australia** - [Chief Engineer](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Chief-Engineer_REQ266946)  
   Bangalore - Manyata Tech Park Road
 
-- **Commonwealth Bank of Australia** - [Operational Risk Senior Analyst](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Operational-Risk-Senior-Analyst_REQ266989)  
+- **Commonwealth Bank of Australia** - [Engineering Senior Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Engineering-Senior-Manager_REQ264830)  
   Bangalore - Manyata Tech Park Road
 
-- **Commonwealth Bank of Australia** - [Situation Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Situation-Manager_REQ270404)  
-  Bangalore - Manyata Tech Park Road
+- **Fox** - [Director, Engineering – Personalization & Recommendations API (PNR)](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Director--Engineering---Personalization---Recommendations-API--PNR-_R50034191)  
+  IND-KA-Bengaluru
 
-- **Natwest** - [Principal Engineer, VP](https://rbs.wd3.myworkdayjobs.com/en-US/RBS/job/Bengaluru/Principal-Engineer--VP_R-00286537)  
-  Bengaluru
+- **NVIDIA** - [CAD Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1)  
+  India, Bengaluru
+
+- **NVIDIA** - [HPC Operations Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195)  
+  India, Bengaluru
+
+- **NVIDIA** - [CPU Verification Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CPU-Verification-Engineer_JR2015980)  
+  India, Bengaluru
 
 - **Razorpay** - [Communication Designer](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754926005)  
+  Bengaluru
+
+- **Razorpay** - [Executive, Finance](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765352005)  
   Bengaluru
 
 - **Razorpay** - [Executive, Group Compliance](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4761661005)  
@@ -104,29 +143,26 @@ Each company files engineering roles under its own job family. If a title below 
 - **Razorpay** - [Senior Associate - Corporate Strategy](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4725604005)  
   Bengaluru
 
-- **Razorpay** - [Senior Associate, Emerging Business](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759912005)  
+- **Razorpay** - [Senior Associate, Emerging Business](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759906005)  
   Bengaluru
 
 - **Razorpay** - [Senior Executive, Finance](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762396005)  
   Bengaluru
 
-- **Razorpay** - [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005)  
+- **Razorpay** - [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005)  
   Bengaluru
 
 - **Razorpay** - [Senior Product Marketing Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005)  
   Bengaluru
 
-- **Salesforce** - [Associate Technical Support Engineer (French/German/ Italian/Portuguese Speaking)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Associate-Technical-Support-Engineer_JR356515)  
+- **Salesforce** - [Product Management Director, AI SRE and Event Intelligence](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576)  
   India - Hyderabad
 
-- **Salesforce** - [Director  Strategy & Programs](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Director--Strategy---Programs_JR368053)  
+- **Salesforce** - [Named Account Executive - Automotive Industry](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Named-Account-Executive---Automotive-Industry_JR371839)  
   India - Bangalore
 
 - **Salesforce** - [Senior Manager, Workplace Events](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Senior-Manager--Workplace-Events_JR372353)  
   India - Bangalore
-
-- **Salesforce** - [Information Security Senior](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Information-Security-Senior_JR365043)  
-  India - Hyderabad
 
 - **Salesforce** - [AI/ML Technical Architect/Senior Technical Architect](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/AI-ML-Technical-Architect-Senior-Technical-Architect_JR372191)  
   India - Bangalore
@@ -137,10 +173,7 @@ Each company files engineering roles under its own job family. If a title below 
 - **Salesforce** - [Solution Builder (Technical Builder) - BLR](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Solution-Builder--Technical-Builder----BLR_JR371417)  
   India - Bangalore
 
-- **Salesforce** - [Product Management Director, AI SRE and Event Intelligence](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Product-Management-Director--Employee-Service-_JR369576)  
-  India - Hyderabad
-
-- **Takeda** - [Senior Manager - MBR Designer](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Manager---MBR-Designer_R0196372)  
+- **Takeda** - [Process Engineering Design Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Process-Engineering-Design-Lead_R0190057)  
   IND - Bengaluru
 
 - **Takeda** - [Head Process Design](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Head-Process-Design_R0189880)  
@@ -155,134 +188,17 @@ Each company files engineering roles under its own job family. If a title below 
 - **Takeda** - [Aprimo & Veeva Operations Analyst](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Aprimo---Veeva-Operations-Analyst_R0193604)  
   IND - Bengaluru
 
-- **Takeda** - [Manager, Quantitative Clinical Pharmacology Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Manager--Quantitative-Clinical-Pharmacology-Lead_R0192243)  
-  IND - Bengaluru
-
 - **Takeda** - [Senior Analyst Decision Science](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Analyst-Decision-Science_R0196114)  
   IND - Bengaluru
 
-- **Takeda** - [Platform, Engineer V](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Platform--Engineer-V_R0196421-1)  
-  IND - Bengaluru
+- **Visa** - [Senior Product Manager](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W)  
+  IN - Bengaluru, India
 
-- **Takeda** - [Senior Product Owner - Ontology & Knowledge Graph](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Product-Owner---Ontology---Knowledge-Graph_R0196452)  
-  IND - Bengaluru
+- **Visa** - [SW Engineer SW Engineer (1 - 2 years of exp as Full Stack Developers Python / Java,  Angular / React and GenAI)](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/SW-Engineer-SW-Engineer--1---2-years-of-exp-as-Full-Stack-Developers-Python---Java---Angular---React-and-GenAI-_REF090566W)  
+  IN - Bengaluru, India
 
-- **Takeda** - [Publication Operations Manager](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Publication-Operations-Manager_R0191799)  
-  IND - Bengaluru
+- **Visa** - [Manager - Card Portfolio Optimization Consulting, VCA X](https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Manager---Card-Portfolio-Optimization-Consulting--VCA-X_REF090510W-1)  
+  IN - Bengaluru, India
 
-- **Takeda** - [Executive Coordinator](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Executive-Coordinator_R0196629-1)  
-  IND - Bengaluru
-
-- **Takeda** - [SFMC Campaign Operation Specialist](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/SFMC-Campaign-Operation-Specialist_R0189711)  
-  IND - Bengaluru
-
-- **Takeda** - [Executive Assistant](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Executive-Assistant_R0196510)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Manager, CAPTIVATE Central Planner](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru---Research-and-Development/Senior-Manager--CAPTIVATE-Central-Planner_R0196086)  
-  IND - Bengaluru - Research and Development
-
-- **Takeda** - [Manager, CAPTIVATE Central Planner](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru---Research-and-Development/Manager--CAPTIVATE-Central-Planner_R0196344)  
-  IND - Bengaluru - Research and Development
-
-- **Takeda** - [Data Scientist](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Data-Scientist_R0195360)  
-  IND - Bengaluru
-
-- **Takeda** - [SFMC AgentForce Specialist](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/SFMC-AgentForce-Specialist_R0195920)  
-  IND - Bengaluru
-
-- **Takeda** - [Global Pricing Lead, Dengue](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Global-Pricing-Lead--Dengue_R0196121)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Manager, GRA CMC & Devices](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Manager--Global-Regulatory-Affairs-CMC---Devices_R0194739)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Aprimo & Veeva Vault Operations Specialist](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Aprimo---Veeva-Vault-Operations-Specialist_R0193606)  
-  IND - Bengaluru
-
-- **Takeda** - [Associate Director, GRA CMC & Devices](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Associate-Director--Global-Regulatory-Affairs-CMC---Devices_R0194742)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Analyst — Dashboarding & Commercial Analytics](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Analyst---Dashboarding---Commercial-Analytics_R0192760)  
-  IND - Bengaluru
-
-- **Takeda** - [Principal Analyst — Dashboarding & Commercial Analytics](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Principal-Analyst---Dashboarding---Commercial-Analytics_R0192759)  
-  IND - Bengaluru
-
-- **Takeda** - [Associate Director – Platform Engineering & Delivery Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Associate-Director---Platform-Engineering---Delivery-Lead_R0196220)  
-  IND - Bengaluru
-
-- **Takeda** - [Associate Director – Scientific Biomarker Enablement, Translational Biomarkers and Bioanalytics](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru---Research-and-Development/Senior-Scientist--translational-Biomarkers-and-Bioanalytics_R0187357-1)  
-  IND - Bengaluru - Research and Development
-
-- **Takeda** - [Principal Analyst, Forecasting](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Principal-Analyst--Forecasting_R0184020)  
-  IND - Bengaluru
-
-- **Takeda** - [Category Associate – Contingent Labor (Senior Manager)](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Category-Associate---Contingent-Labor_R0191350)  
-  IND - Bengaluru
-
-- **Takeda** - [Manager Strategy and Operations (Global Pricing and Access)](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Manager-Strategy-and-Operations--Global-Pricing-and-Access-_R0195741)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Manager Capabilities & Transformation (Global Pricing and Access)](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Manager-Capabilities---Transformation--Global-Pricing-and-Access-_R0195743)  
-  IND - Bengaluru
-
-- **Takeda** - [Manager Access Policy & Future Readiness](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Manager-Access-Policy---Future-Readiness_R0195744)  
-  IND - Bengaluru
-
-- **Takeda** - [Associate Director, Clinical Data Standards](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Associate-Director--Clinical-Data-Standards_R0195355-1)  
-  IND - Bengaluru
-
-- **Takeda** - [Associate Director, Clinical Data Scientist – Statistics](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Associate-Director--Clinical-Data-Scientist---Statistics_R0194809)  
-  IND - Bengaluru
-
-- **Takeda** - [Manager, Pharmacovigilance Operations](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Manager--Pharmacovigilance-Operations_R0196066)  
-  IND - Bengaluru
-
-- **Takeda** - [GCC Medical Grants & Sponsorship Reconciliation Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/GCC-Medical-Grants---Sponsorship-Reconciliation-Lead_R0196026)  
-  IND - Bengaluru
-
-- **Takeda** - [Sr Manager, Digital Health Product](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Sr-Manager--Digital-Health-Product_R0194832)  
-  IND - Bengaluru
-
-- **Takeda** - [Associate Director, Quantitative Clinical Pharmacology Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Associate-Director--Quantitative-Clinical-Pharmacology-Lead_R0196085-1)  
-  IND - Bengaluru
-
-- **Takeda** - [Director, Quantitative Clinical Pharmacology Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru---Research-and-Development/Director--Quantitative-Clinical-Pharmacology-Lead_R0196083)  
-  IND - Bengaluru - Research and Development
-
-- **Takeda** - [GCM Evidence Generation Study Design & Execution Lead](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/GCM-Evidence-Generation-Study-Design---Execution-Lead_R0196129)  
-  IND - Bengaluru
-
-- **Takeda** - [Strategy & Marketing Lead, Dengue](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Strategy---Marketing-Lead--Dengue_R0194391)  
-  IND - Bengaluru
-
-- **Takeda** - [GCM Transformation Program Senior Manager](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/GCM-Transformation-Program-Senior-Manager_R0195914)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Director, Clinical Data Science, Team Lead India](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Senior-Director--Clinical-Data-Science--Team-Lead-India_R0196161-1)  
-  IND - Bengaluru
-
-- **Takeda** - [Digital Content Team Lead -  Medical Affairs](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Digital-Content-Team-Lead_R0187180)  
-  IND - Bengaluru
-
-- **Takeda** - [Global Programme Lead, Dengue](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Global-Programme-Lead--Dengue_R0194388)  
-  IND - Bengaluru
-
-- **Takeda** - [Strategy & Consumer Marketing Lead, Dengue](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Strategy---Consumer-Marketing-Lead--Dengue_R0194392)  
-  IND - Bengaluru
-
-- **Takeda** - [Category Associate – Meetings, Conferences & Events (Senior Manager)](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Category-Associate---Meetings--Conferences---Events_R0191349)  
-  IND - Bengaluru
-
-- **Takeda** - [Category Associate – Consulting (Senior Manager)](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Category-Associate---Consulting_R0191351)  
-  IND - Bengaluru
-
-- **Takeda** - [Category Associate – Patient Services (Senior Manager)](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Category-Associate---Patient-Services_R0191348)  
-  IND - Bengaluru
-
-- **Takeda** - [Director, Performance Monitoring & Insights](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Director--Performance-Monitoring---Insights_R0195193)  
-  IND - Bengaluru
-
-- **Takeda** - [Platform Analyst  for Signavio](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Platform-Analyst--for-Signavio_R0194684)  
-  IND - Bengaluru
+- **Wells Fargo** - [Principal Engineer](https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs/job/Bengaluru-India/Principal-Engineer_R-564508-1)  
+  Bengaluru, India
