@@ -2,12 +2,6 @@
 
 Each company files engineering roles under its own job family. If a title below looks relevant, add its distinctive phrase to `filters.title_keywords` in config.json.
 
-- **Adobe** - [Full Stack Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197)  
-  Bangalore
-
-- **Adobe** - [Forward Deployed Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Forward-Deployed-Engineer_R174269)  
-  Bangalore
-
 - **Amazon** - [Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10638348/senior-risk-manager-inspection-finance-operations-risk-governance-experience-finance-operations-risk-governance-experience-forge)  
   Hyderabad, Telangana, IND
 
@@ -20,8 +14,14 @@ Each company files engineering roles under its own job family. If a title below 
 - **Amazon** - [Investigation Associate, Middle Mile Product & Technology](https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology)  
   Bengaluru, Karnataka, IND
 
-- **Amazon** - [Account Manager-Ad Sales, Amazon Ads](https://www.amazon.jobs/en/jobs/10637245/account-manager-ad-sales-amazon-ads)  
+- **Amazon** - [Senior Program Manager, Workplace Support GREF](https://www.amazon.jobs/en/jobs/10637229/senior-program-manager-workplace-support-gref)  
+  Hyderabad, Telangana, IND
+
+- **Amazon** - [Sr.SDE](https://www.amazon.jobs/en/jobs/10639027/sr-sde)  
   Bengaluru, Karnataka, IND
+
+- **Amazon** - [Software Development Engineer, Ship With Amazon](https://www.amazon.jobs/en/jobs/10639065/software-development-engineer-ship-with-amazon)  
+  Hyderabad, Telangana, IND
 
 - **Amazon** - [System Devlopment Engineer](https://www.amazon.jobs/en/jobs/10637186/system-devlopment-engineer)  
   Chennai, Tamil Nadu, IND
@@ -35,80 +35,17 @@ Each company files engineering roles under its own job family. If a title below 
 - **Amazon** - [System Development Engineer, Kindle Ingestion eXperience](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience)  
   Bengaluru, Karnataka, IND
 
-- **Amazon** - [SDET - Embedded, SSG](https://www.amazon.jobs/en/jobs/10634042/sdet-embedded-ssg)  
-  Bengaluru, Karnataka, IND
+- **Barclays** - [Liquidity Risk Reporting – Analyst](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Liquidity-Risk-Reporting---BA4_JR-0000137572)  
+  Chennai, DLF IT Park
 
-- **Caterpillar** - [Business Intelligence Analyst](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/Business-Intelligence-Analyst_R0000409675)  
-  Bangalore, Karnataka
+- **Barclays** - [VP - BX Controller, Reporting & Transformation](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/VP---BX-Controller--Reporting---Transformation_JR-0000142982-1)  
+  Chennai, DLF IT Park
 
-- **Caterpillar** - [Design Engineer- Mechanical](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/Design-Engineer--Mechanical_R0000399689)  
-  Bangalore, Karnataka
+- **Barclays** - [Quality Assurance Analyst](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Quality-Assurance-Analyst_JR-0000132558)  
+  Chennai, DLF IT Park
 
-- **Caterpillar** - [Sr LPA  - Logistics Analyst](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/Sr-LPA----Logistics-Analyst_R0000410862-1)  
-  Bangalore, Karnataka
-
-- **Caterpillar** - [Product Service Engineer](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Chennai-Tamil-Nadu/Product-Service-Engineer_R0000410506-1)  
-  Chennai, Tamil Nadu
-
-- **Fox** - [Director, Engineering – Personalization & Recommendations API (PNR)](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Director--Engineering---Personalization---Recommendations-API--PNR-_R50034191)  
-  IND-KA-Bengaluru
-
-- **GSK** - [Senior Product Manager - Quality Systems](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal-Engineer---QA-systems_449082)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Analyst / Lead / Senior Lead – Planning & Forecasting Analyst](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Karnataka---Bengaluru/Senior-Analyst---Lead---Senior-Lead---Planning---Forecasting-Analyst_452125)  
-  India - Karnataka - Bengaluru
-
-- **GSK** - [Manager/Senior Manager- Quality Project- GCC](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Manager-Senior-Manager--Quality-Project--GCC_454215)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Manager - Operational Excellence, GCC Quality](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Manager---Operational-Excellence--GCC-Quality_454234)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Principal Tech Engineer – Site Serialisation Systems](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/India---Karnataka---Bengaluru/Principal-Tech-Engineer---Site-Serialisation-Systems_449113)  
-  India - Karnataka - Bengaluru
-
-- **GSK** - [Associate Director, Product Owner - Compliance](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Associate-Director--Product-Owner---Compliance_448838)  
-  Hyderabad Wework Krishe Emerald
-
-- **GSK** - [Director - Security Architecture & Solution Engineering - OT Security](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Director---Security-Architecture---Solution-Engineering---OT-Security_450118)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Lead - Management Accounting](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Lead---Management-Accounting_447707)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Principal - GCP Platform Architect](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---GCP-Platform-Architect_448964)  
-  Hyderabad Wework Krishe Emerald
-
-- **GSK** - [Senior Manager-QA Oversight GCC Quality](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Manager-QA-Oversight-GCC-Quality_453953)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Principal - Product Owner Cloud Network](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal---Product-Owner-Cloud-Network_451923-1)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Principal Manufacturing Systems Analyst](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal-Manufacturing-Systems-Analyst_448979)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Principal - IAM Privileged Access and Identity Security](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Principal---IAM-Privileged-Access-and-Identity-Security_449978)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Principal - Product Owner - EUC/MDM](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal---Product-Owner---EUC-MDM_449010-1)  
-  Hyderabad Wework Krishe Emerald
-
-- **GSK** - [Senior Director, Distinguished Engineer – SDLC and Autonomous Development, DevCMO Tech](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Director--Distinguished-Engineer---SDLC-and-Autonomous-Development--DevCMO-Tech_450742)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Principle SDLC Solution Architect, DevCMO Tech](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal-Full-Stack-Engineer_450744)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Area Medical Advisor - Hemato-oncology(South)](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Chennai-One-Rohini/Area-Medical-Advisor---Hemato-oncology-South-_453757)  
-  Chennai One Rohini
-
-- **GSK** - [Senior Principal Cloud Foundations Engineer](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Bengaluru-Luxor-North-Tower/Senior-Principal-Cloud-Foundations-Engineer---GCP_449041)  
-  Bengaluru Luxor North Tower
-
-- **GSK** - [Senior Principal Cloud Foundations Engineer – Automation](https://gsk.wd5.myworkdayjobs.com/en-US/GSKCareers/job/Hyderabad-Wework-Krishe-Emerald/Senior-Principal-Cloud-Foundations-Engineer---Automation_449037)  
-  Hyderabad Wework Krishe Emerald
+- **JPMC** - [Fund Servicing Manager Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210820066)  
+  Bengaluru, Karnataka, India
 
 - **JPMC** - [Product Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210800523)  
   Bengaluru, Karnataka, India
@@ -128,9 +65,6 @@ Each company files engineering roles under its own job family. If a title below 
 - **JPMC** - [GFCC Detect/Report Specialist - IV (AML - Transaction Monitoring)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210811675)  
   Hyderabad, Telangana, India
 
-- **JPMC** - [Technology Support II, Digital Enablement Production Management](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812580)  
-  Bengaluru, Karnataka, India
-
 - **JPMC** - [Business Manager - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817804)  
   Bengaluru, Karnataka, India
 
@@ -143,19 +77,31 @@ Each company files engineering roles under its own job family. If a title below 
 - **JPMC** - [Compliance Disclosure of Interest Data Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210794554)  
   Hyderabad, Telangana, India
 
-- **JPMC** - [Payment Lifecycle Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210812234)  
-  Bengaluru, Karnataka, India
+- **NVIDIA** - [CAD Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1)  
+  India, Bengaluru
 
-- **JPMC** - [Credit Support Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817317)  
-  Bengaluru, Karnataka, India
+- **NVIDIA** - [HPC Operations Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195)  
+  India, Bengaluru
 
-- **JPMC** - [Associate - Compliance and Ops Risk Test Sr Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210819097)  
-  Bengaluru, Karnataka, India
+- **NVIDIA** - [CPU Verification Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CPU-Verification-Engineer_JR2015980)  
+  India, Bengaluru
 
-- **Razorpay** - [Analyst, Financial Operations](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005)  
-  Bengaluru
+- **NVIDIA** - [Senior Verification Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Verification-Engineer_JR2017971)  
+  India, Bengaluru
+
+- **NVIDIA** - [DFT Engineer - Hardware](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/DFT-Engineer---Hardware_JR2018054)  
+  India, Bengaluru
+
+- **NVIDIA** - [Verification Engineer, Performance](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Verification-Engineer--Performance_JR2014531)  
+  India, Bengaluru
+
+- **NVIDIA** - [Verification Engineer - PCIE](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Verification-Engineer---PCIE_JR2023400)  
+  India, Bengaluru
 
 - **Razorpay** - [Associate, Performance Marketing](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005)  
+  Bengaluru
+
+- **Razorpay** - [Business Analyst](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005)  
   Bengaluru
 
 - **Razorpay** - [Communication Designer](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005)  
@@ -200,17 +146,11 @@ Each company files engineering roles under its own job family. If a title below 
 - **Razorpay** - [Senior Executive, Finance](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762396005)  
   Bengaluru
 
-- **Razorpay** - [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005)  
+- **Razorpay** - [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005)  
   Bengaluru
 
 - **Razorpay** - [Senior Product Marketing Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762418005)  
   Bengaluru
-
-- **Razorpay** - [Senior Software Development Engineer](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005)  
-  Bengaluru
-
-- **Salesforce** - [Senior Manager, Technical Consulting](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Manager--Technical-Consulting--Slack_JR363642)  
-  India - Bangalore
 
 - **Salesforce** - [Security Solution Product Manager, Office of the CISO](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736)  
   India - Hyderabad
