@@ -2,19 +2,19 @@
 
 Each company files engineering roles under its own job family. If a title below looks relevant, add its distinctive phrase to `filters.title_keywords` in config.json.
 
-- **Amazon** - [Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10638348/senior-risk-manager-inspection-finance-operations-risk-governance-experience-finance-operations-risk-governance-experience-forge)  
-  Hyderabad, Telangana, IND
+- **Adobe** - [Senior Manager - Data Architecture & Engineering](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Mgr--Professional-Services-Consulting-4_R173708)  
+  Bangalore
 
-- **Amazon** - [AHS Sr. Specialist - English & German, Account Health Support](https://www.amazon.jobs/en/jobs/10637798/ahs-sr-specialist-english-german-account-health-support)  
-  Hyderabad, Telangana, IND
+- **Adobe** - [Principal Scientist - Adobe Brand Intelligence](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Principal-Scientist---Adobe-Brand-Intelligence_R170230-1)  
+  Bangalore
 
-- **Amazon** - [Catalog Specialist, WWRR Science Annotation Team](https://www.amazon.jobs/en/jobs/10638317/catalog-specialist-wwrr-science-annotation-team)  
-  Hyderabad, Telangana, IND
+- **Adobe** - [Full Stack Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Bangalore/Full-Stack-Engineer_R174197)  
+  Bangalore
 
-- **Amazon** - [Investigation Associate, Middle Mile Product & Technology](https://www.amazon.jobs/en/jobs/10637640/investigation-associate-middle-mile-product-technology)  
+- **Amazon** - [Vendor Consultant, Vendor Consultant](https://www.amazon.jobs/en/jobs/10639186/vendor-consultant-vendor-consultant)  
   Bengaluru, Karnataka, IND
 
-- **Amazon** - [Senior Program Manager, Workplace Support GREF](https://www.amazon.jobs/en/jobs/10637229/senior-program-manager-workplace-support-gref)  
+- **Amazon** - [Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience, Finance Operations Risk, Governance & Experience (FORGE)](https://www.amazon.jobs/en/jobs/10638348/senior-risk-manager-inspection-finance-operations-risk-governance-experience-finance-operations-risk-governance-experience-forge)  
   Hyderabad, Telangana, IND
 
 - **Amazon** - [Sr.SDE](https://www.amazon.jobs/en/jobs/10639027/sr-sde)  
@@ -32,17 +32,44 @@ Each company files engineering roles under its own job family. If a title below 
 - **Amazon** - [Sr. Software Dev Engineer](https://www.amazon.jobs/en/jobs/10635086/sr-software-dev-engineer)  
   Bengaluru, Karnataka, IND
 
-- **Amazon** - [System Development Engineer, Kindle Ingestion eXperience](https://www.amazon.jobs/en/jobs/10637187/system-development-engineer-kindle-ingestion-experience)  
-  Bengaluru, Karnataka, IND
+- **Amgen** - [Data Scientist](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Data-Scientist_R-251196)  
+  India - Hyderabad
+
+- **Amgen** - [Sr. Data Engineer – Clinical Data Hub](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Data-Engineer---Clinical-Data-Hub_R-244806)  
+  India - Hyderabad
+
+- **Amgen** - [Sr. Data Scientist – Data Sciences & AI](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Sr-Data-Scientist---Data-Sciences---AI_R-248500)  
+  India - Hyderabad
+
+- **Amgen** - [Senior Data Scientist(Data & Analytics) - Python](https://amgen.wd1.myworkdayjobs.com/en-US/Careers/job/India---Hyderabad/Senior-Data-Scientist-Data---Analytics----Python_R-253273)  
+  India - Hyderabad
 
 - **Barclays** - [Liquidity Risk Reporting – Analyst](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Liquidity-Risk-Reporting---BA4_JR-0000137572)  
   Chennai, DLF IT Park
 
-- **Barclays** - [VP - BX Controller, Reporting & Transformation](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/VP---BX-Controller--Reporting---Transformation_JR-0000142982-1)  
-  Chennai, DLF IT Park
-
 - **Barclays** - [Quality Assurance Analyst](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Quality-Assurance-Analyst_JR-0000132558)  
   Chennai, DLF IT Park
+
+- **Barclays** - [Analyst - PC & FC Casablanca FGAAP](https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Chennai-DLF-IT-Park/Analyst---PC---FC-Casablanca-FGAAP_JR-0000137920)  
+  Chennai, DLF IT Park
+
+- **Caterpillar** - [Business Intelligence Analyst](https://cat.wd5.myworkdayjobs.com/en-US/CaterpillarCareers/job/Bangalore-Karnataka/Business-Intelligence-Analyst_R0000409675)  
+  Bangalore, Karnataka
+
+- **Commonwealth Bank of Australia** - [Engineering Senior Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Engineering-Senior-Manager_REQ270904-2)  
+  Bangalore - Manyata Tech Park Road
+
+- **Commonwealth Bank of Australia** - [Engineering Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Engineering-Manager_REQ270032)  
+  Bangalore - Manyata Tech Park Road
+
+- **Commonwealth Bank of Australia** - [Cyber Generalist Manager](https://cba.wd3.myworkdayjobs.com/en-US/CommBank_Careers/job/Bangalore---Manyata-Tech-Park-Road/Cyber-Generalist-Manager_REQ269521)  
+  Bangalore - Manyata Tech Park Road
+
+- **JPMC** - [Senior Lead Software Engineer - Salesforce](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210818258)  
+  Hyderabad, Telangana, India
+
+- **JPMC** - [Associate - Financial Analysis - Global Real Estate Finance](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210820270)  
+  Bengaluru, Karnataka, India
 
 - **JPMC** - [Fund Servicing Manager Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210820066)  
   Bengaluru, Karnataka, India
@@ -62,49 +89,13 @@ Each company files engineering roles under its own job family. If a title below 
 - **JPMC** - [Lead Infrastructure Engineer - SDWAN](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210819281)  
   Bengaluru, Karnataka, India
 
-- **JPMC** - [GFCC Detect/Report Specialist - IV (AML - Transaction Monitoring)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210811675)  
-  Hyderabad, Telangana, India
+- **Natwest** - [Site Reliability Engineer, VP](https://rbs.wd3.myworkdayjobs.com/en-US/RBS/job/Bengaluru/Site-Reliability-Engineer--VP_R-00289762)  
+  Bengaluru
 
-- **JPMC** - [Business Manager - Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210817804)  
-  Bengaluru, Karnataka, India
-
-- **JPMC** - [Onboarding Associate - Team Manager](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210818237)  
-  Bengaluru, Karnataka, India
-
-- **JPMC** - [Operation Specialist](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210819348)  
-  Bengaluru, Karnataka, India
-
-- **JPMC** - [Compliance Disclosure of Interest Data Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/210794554)  
-  Hyderabad, Telangana, India
-
-- **NVIDIA** - [CAD Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CAD-Engineer_JR2014480-1)  
-  India, Bengaluru
-
-- **NVIDIA** - [HPC Operations Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/HPC-Operations-Engineer_JR2014195)  
-  India, Bengaluru
-
-- **NVIDIA** - [CPU Verification Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/CPU-Verification-Engineer_JR2015980)  
-  India, Bengaluru
-
-- **NVIDIA** - [Senior Verification Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Senior-Verification-Engineer_JR2017971)  
-  India, Bengaluru
-
-- **NVIDIA** - [DFT Engineer - Hardware](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/DFT-Engineer---Hardware_JR2018054)  
-  India, Bengaluru
-
-- **NVIDIA** - [Verification Engineer, Performance](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Verification-Engineer--Performance_JR2014531)  
-  India, Bengaluru
-
-- **NVIDIA** - [Verification Engineer - PCIE](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/Verification-Engineer---PCIE_JR2023400)  
-  India, Bengaluru
+- **PayPal** - [Staff Data Scientist](https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Chennai-Tamil-Nadu-India/Staff-Data-Scientist_R0138621)  
+  Chennai, Tamil Nadu, India
 
 - **Razorpay** - [Associate, Performance Marketing](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005)  
-  Bengaluru
-
-- **Razorpay** - [Business Analyst](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005)  
-  Bengaluru
-
-- **Razorpay** - [Communication Designer](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005)  
   Bengaluru
 
 - **Razorpay** - [Lead Database Administrator](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4744101005)  
@@ -116,22 +107,7 @@ Each company files engineering roles under its own job family. If a title below 
 - **Razorpay** - [Manager, Cross Border](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005)  
   Bengaluru
 
-- **Razorpay** - [Product Designer II](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4757185005)  
-  Bengaluru
-
-- **Razorpay** - [Product Manager II](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759465005)  
-  Bengaluru
-
-- **Razorpay** - [Product Manager II - AI](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4750360005)  
-  Bengaluru
-
-- **Razorpay** - [Product Manager II - Payment Methods](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4727236005)  
-  Bengaluru
-
 - **Razorpay** - [Product Manager II - Payment Platforms](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749335005)  
-  Bengaluru
-
-- **Razorpay** - [Product Manager II - POS](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4715389005)  
   Bengaluru
 
 - **Razorpay** - [Product Manager II - Rize](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005)  
@@ -141,9 +117,6 @@ Each company files engineering roles under its own job family. If a title below 
   Bengaluru
 
 - **Razorpay** - [Senior Associate - Corporate Strategy](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4725604005)  
-  Bengaluru
-
-- **Razorpay** - [Senior Executive, Finance](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762396005)  
   Bengaluru
 
 - **Razorpay** - [Senior Product Manager](https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005)  
@@ -183,10 +156,4 @@ Each company files engineering roles under its own job family. If a title below 
   IND - Bengaluru
 
 - **Takeda** - [Digital Content Team Lead -  Medical Affairs](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Digital-Content-Team-Lead_R0187180)  
-  IND - Bengaluru
-
-- **Takeda** - [Senior Manager, Process Operations & Product Management](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru---Research-and-Development/Senior-Manager--Process-Operations---Product-Management_R0189493)  
-  IND - Bengaluru - Research and Development
-
-- **Takeda** - [Aprimo & Veeva Vault Operations Specialist](https://takeda.wd502.myworkdayjobs.com/en-US/External/job/IND---Bengaluru/Aprimo---Veeva-Vault-Operations-Specialist_R0193605)  
   IND - Bengaluru
